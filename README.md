@@ -1,17 +1,29 @@
-# G5 · GitHub image validation
+# G5-D3.1 · final technical validation
 
-Temporary, public comparison of the three approved assets. This is not the profile README.
+Experimental branch only. This is **not** the public profile README.
 
-## Primary · GIF
+## Recommended · GIF
 
-<img src="./assets/gif-700-12-32-ffmpeg.gif" width="700" alt="Thúlio Silva — Product Engineer. Animated monochrome ASCII network on a graphite banner." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/g5-d31-dark.gif">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/g5-d31-light.gif">
+  <img src="./assets/g5-d31-light.gif" width="700" alt="Thúlio Silva — Product Engineer · Full-Stack & Applied AI. Rede generativa ASCII em movimento, dissolvendo-se nas bordas.">
+</picture>
 
-## Alternative · animated WebP
+## Technical alternative · animated WebP
 
-<img src="./assets/webp-700-12-q90.webp" width="700" alt="Thúlio Silva — Product Engineer. Animated monochrome ASCII network on a graphite banner." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/g5-d31-dark.webp">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/g5-d31-light.webp">
+  <img src="./assets/g5-d31-light.webp" width="700" alt="Alternativa WebP animada da mesma rede G5-D3.1.">
+</picture>
 
-## Static · PNG
+## Static · frame 85 / tick 425
 
-<img src="./assets/v3-tick-425.png" width="700" alt="Thúlio Silva — Product Engineer. Still frame of the monochrome ASCII network on a graphite banner." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/g5-d31-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/g5-d31-light.png">
+  <img src="./assets/g5-d31-light.png" width="700" alt="Versão estática do campo generativo G5-D3.1.">
+</picture>
 
-All three are shown at a maximum width of 700 px, with the original 10:3 aspect ratio. Image URLs are relative to this repository. Animation may depend on the viewer's GitHub accessibility settings.
+The approved source is 1200 × 460, chemical field 240 × 92. Animated files retain the exact 12:4.6 proportion at 900 × 345, 100 frames. This test branch compares formats; the future profile README should include **only the recommended picture**.
